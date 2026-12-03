@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <!-- Instant cleanse with neutroamine -->
   <RecipeDef ParentName="SurgeryFlesh">
     <defName>CleanseSkunkMuskNeutroamine</defName>
     <label>cleanse skunk musk (neutroamine)</label>
@@ -32,7 +31,6 @@
     </fixedIngredientFilter>
   </RecipeDef>
 
-  <!-- Instant cleanse with chemfuel; may burn -->
   <RecipeDef ParentName="SurgeryFlesh">
     <defName>CleanseSkunkMuskChemfuel</defName>
     <label>cleanse skunk musk (chemfuel)</label>
@@ -63,7 +61,6 @@
     </fixedIngredientFilter>
   </RecipeDef>
 
-  <!-- Slow cleanse: herbal medicine over ~24 hours -->
   <RecipeDef ParentName="SurgeryFlesh">
     <defName>CleanseSkunkMuskHerbal</defName>
     <label>cleanse skunk musk (herbal medicine)</label>
@@ -92,7 +89,6 @@
     </fixedIngredientFilter>
   </RecipeDef>
 
-  <!-- Slow cleanse: milk over ~24 hours -->
   <RecipeDef ParentName="SurgeryFlesh">
     <defName>CleanseSkunkMuskMilk</defName>
     <label>cleanse skunk musk (milk)</label>

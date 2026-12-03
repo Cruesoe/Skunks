@@ -45,7 +45,6 @@
     <label>skunkskin</label>
     <description>Lightweight leather harvested from a skunk. Dark and soft, with a faint lingering musk that never quite washes out.</description>
     <graphicData>
-      <!-- Matches skunk body fur: deep warm charcoal-black -->
       <color>(10,10,10)</color>
     </graphicData>
     <statBases>
