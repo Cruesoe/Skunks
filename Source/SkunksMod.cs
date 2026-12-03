@@ -12,7 +12,7 @@ public class SkunksMod : Mod
 		: base(content)
 	{
 		Settings = GetSettings<SkunksSettings>();
-		new Harmony("guppyfacesarecute.skunks").PatchAll();
+		new Harmony("guppyfacesarecute.skunks").PatchAll(typeof(SkunksMod).Assembly);
 		LongEventHandler.ExecuteWhenFinished(BattleSkunkUtility.ApplyRaceChanges);
 	}
 
