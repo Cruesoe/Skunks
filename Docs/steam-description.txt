@@ -41,3 +41,6 @@ Safe to add to an existing save.
 
 [h2]Credits[/h2]
 Thanks to [b]GuppyFacesAreCute[/b] for the original Skunks mod.
+
+[h2]Discord[/h2]
+Questions, bug reports and suggestions are welcome on [url=https://discord.gg/3Sfwq5C7np]Discord[/url].
